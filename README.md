@@ -10,10 +10,10 @@ Designed for easy printing, minimal post-processing, and practical day-to-day us
 ## 📸 Preview
 
 ### Single Dock
-![Single Dock](images/single.jpg)
+![Single Dock](/images/single.png)
 
 ### Duo Dock
-![Duo Dock](images/duo.jpg)
+![Duo Dock](/images/duo.png)
 
 ---
 
